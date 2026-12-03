@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DevOps Dashboard</h1>
+        <p>Welcome to your Jenkins CI/CD practice application</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Application Status</h2>
+            <p id="status">Application is running successfully!</p>
+            <span class="status">ONLINE</span>
+        </section>
+
+        <section class="card">
+            <h2>DevOps Tools</h2>
+            <div class="tools">
+                <span>Jenkins</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>AWS</span>
+                <span>Terraform</span>
+                <span>Git</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Deployment Information</h2>
+            <p>Application: DevOps Dashboard</p>
+            <p>Version: 1.0.0</p>
+            <p>Environment: Practice</p>
+            <button onclick="checkStatus()">Check Application</button>
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>DevOps CI/CD Practice Project | Jenkins</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
